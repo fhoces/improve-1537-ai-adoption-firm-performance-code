@@ -1,0 +1,11 @@
+# Checks of study 1537, on made-up files (they never count for a level). T = test, P = planted error.
+PASS	T1 Table A1 parse	entries read 71, numbers 1 to 71 each once: True
+PASS	T2 sample equals the generator's design	firms in regression 968, expected 968, same keys: True
+PASS	T3 planted coefficient recovered	estimate 0.8149 (se 0.0160) against planted 0.85; z = -2.20
+PASS	T6 change in AI share equals the generator's own count	firms compared 968 of 968; largest gap 9.71e-17
+PASS	T4 CPI does not move the coefficient	with CPI 0.8148718907, without 0.8148718907
+PASS	T5 clustered standard error against statsmodels	ours 0.814872 (0.01597809); statsmodels 0.814872 (0.01597809)
+PASS	P1 keep NAICS 51 and 54 (planted error must be caught)	estimate 0.2000 (se 0.3959), N 1219 against 968; z = -1.6
+PASS	P2 keep internships (planted error must be caught)	estimate 0.8430 (se 0.0183), N 987 against 968; z = -0.4
+PASS	P3 join Compustat to the postings of the year before (planted error must be caught)	estimate 0.7463 (se 0.0147), N 903 against 968; z = -7.1
+PASS	P4 sum the two years of the share (planted error must be caught)	estimate 0.4074 (se 0.0080), N 968 against 968; z = -55.4

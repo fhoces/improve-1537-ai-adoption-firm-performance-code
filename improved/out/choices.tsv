@@ -1,0 +1,21 @@
+id	choice	default	alternative	place in the paper	switch in code/settings.json
+C1	AI flag of a posting	any skill equal to a Table A1 name (Unicode folded, lower case); entries 68 and 69 read as "Vowpal Wabbit"	the 71 names as printed	p.8 and Table A1 (pp.37-38)	vowpal_wabbit_as_one
+C2	postings kept	all except internships, January 2010 to July 2019; year = calendar year of the posting	internships kept	p.9	exclude_internships, posting_years
+C3	year of a Compustat record	fyear	calendar year of datadate	not stated	year_match
+C4	unit of AI Share	fraction 0 to 1	percent	Table 6 note ("ratio"); Table 1 prints percent	ai_share_unit
+C5	period averages	mean of the two annual ratios; mean of the two annual logs	pooled counts; log of the mean	Table 6 note	share_average, log_average
+C6	logs	log; log(1+x) for R&D	log for R&D, zero when missing	not stated; Table 1 (Log(R&D): 11,531 observations, minimum -4.091) fits the alternative better; on no output built here	log1p_vars
+C7	sample of firms	drop missing or negative assets or sales; drop NAICS 51 and 54; firm in Compustat and with postings in 2010, 2011, 2017 and 2018	-	p.9; Table 6 note	exclude_naics2, start_years, end_years
+C8	deflation	CPI of the year when given	none	p.9 ("adjusted for inflation")	cpi.csv present or not
+C9	winsorizing	ratios at 1 and 99 percent, pooled firm-years of the four years, before averaging	winsorize the changes	p.9	winsor_stage, winsor_vars, winsor_pct
+C10	weights	none	employment of 2010-2011	Table 6 note silent; Tables 2-5 weighted	weights
+C11	fixed effects	2-digit NAICS taken literally (31, 32, 33 apart)	31-33 merged	Table 6 note	naics2_merge_manuf
+C12	standard errors	clustered by 2-digit NAICS, Stata's CR1 factor; stars from t with G-1 degrees of freedom	-	Table 6 note	(code)
+C13	controls	all of the Table 6 note; exclusions by column as in the note	-	Table 6 note; pp.14-15	outcomes
+C14	software share	share of postings with a skill flagged software and specialised	any software skill	p.14	software_rule
+C15	missing R&D dummy	missing in any of the four years	missing in 2010-2011	footnote 7, p.14	rd_missing_rule
+C16	commuting-zone controls	weighted by the firm's 2010 postings in each zone	2010-2011 postings	Table 6 note	cz_weight_years
+C17	total investment	R&D + Capex + acquisitions, missing parts as zero	-	p.14	(code)
+C18	industry of a firm	NAICS of its latest record of the four years	first record	not stated	(code)
+C19	two records for one firm-year	keep the latest datadate	-	not stated	(code)
+C20	firm without a NAICS code	leaves the regression	-	needed for the fixed effects	(code)

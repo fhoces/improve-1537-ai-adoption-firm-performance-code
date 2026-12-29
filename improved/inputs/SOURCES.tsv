@@ -1,0 +1,9 @@
+file	public address	date	sha256	note
+paper text (not in the repository)	https://www.oru.se/contentassets/9b13bda3e8f74b109c588558a2b4786e/alekseeva-ai-adoption-and-firm-performance-management-versus-it.pdf	2026-12-03	eb05416accfe26bd4d5856e72e116bbef4a1ca8624cfccbb1fd6f10ecec5c8e5	text extracted from the PDF (PDF sha256 a1db6eb4c5110c1ce74fb1c74c15bade57b47aee5575543572cc5a0cddcd38f3); read at run time for Table A1 only
+postings.csv	Burning Glass Technologies (now Lightcast) postings, January 2010 to July 2019	not obtained	-	sold by the vendor
+skills.csv	Burning Glass skills of each posting	not obtained	-	sold by the vendor
+link.csv	Burning Glass to Compustat linking table with the authors' manual additions	not obtained	-	the vendor's table; the additions are unpublished
+compustat.csv	Compustat North America annual fundamentals (WRDS)	not obtained	-	licence and sign-in
+cz_chars.csv	commuting-zone characteristics as of 2010	not obtained	-	source not named in the paper
+ind_wage.csv	log average 3-digit NAICS industry wage as of 2010	not obtained	-	source not named in the paper
+cpi.csv	consumer price index (optional; does not move the coefficient)	not obtained	-	series not named
