@@ -5,14 +5,14 @@
 | Study | AI Adoption and Firm Performance: Management versus IT |
 | Authors | Liudmila Alekseeva, Mireia Giné, Sampsa Samila and Bledi Taska, 2020 |
 | Version used | Preliminary working paper, July 2020 (first draft 6 February 2020), https://www.oru.se/contentassets/9b13bda3e8f74b109c588558a2b4786e/alekseeva-ai-adoption-and-firm-performance-management-versus-it.pdf |
-| Census score before | 3 of 7: method described with no materials; the job postings and company financials are commercial data and nothing is published |
-| Census score after | 4 of 7: code written from the paper for the whole chain of the main number, tested on made-up files; mark "our code, never run on the authors' data" |
+| Census score before | 2 of 6: method described with no materials; the job postings and company financials are commercial data and nothing is published |
+| Census score after | 3 of 6: code written from the paper for the whole chain of the main number, tested on made-up files; mark "our code, never run on the authors' data" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 5.37 dollars at API list prices: 2.67 for the searches, the code and its checks and 2.70 for the second check and this repository |
 
 ## 1. Summary
-The authors published no code and no data, and their data are sold (Burning Glass job postings and Compustat). This improvement adds code, written from the paper, that runs the whole chain from posting records to the main number: the coefficient of 0.849 on the change in log sales in Table 6. The code was tested on made-up files only, so the score rises to 4: anyone with the data can now run the authors' method as the paper describes it, but no number of the paper has been computed again.
+The authors published no code and no data, and their data are sold (Burning Glass job postings and Compustat). This improvement adds code, written from the paper, that runs the whole chain from posting records to the main number: the coefficient of 0.849 on the change in log sales in Table 6. The code was tested on made-up files only, so the score rises to 3: anyone with the data can now run the authors' method as the paper describes it, but no number of the paper has been computed again.
 
 ## 2. What the authors published
 The paper only. Nothing else was found on 28 December 2026: GitHub (four repository searches and one code search by the authors' names), DataCite (which indexes Harvard Dataverse, openICPSR, Zenodo and others), a web search, and the research pages of two authors (Alekseeva's page lists the paper as a permanent working paper; Giné's page lists it as a working paper with a fifth author, J. Azar, which suggests a later version). Neither page links code or data. The SSRN listing was not opened. A later paper of most of the same authors, "Artificial intelligence adoption and the demand for managerial expertise" (2024), estimates something else and cannot stand in for this one.
